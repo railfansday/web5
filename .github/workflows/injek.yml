@@ -1,0 +1,79 @@
+name: Inject Ads to HTML
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '**.html'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  inject:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Inject Ads into HTML Files
+        run: |
+          python - << 'EOF'
+          import os
+
+          AD_MARKER = "<!-- AD_INJECTED_V1 -->"
+
+          AD_SNIPPET = """
+          <!-- AD_INJECTED_V1 -->
+          <script data-cfasync="false" src="https://bicea.org/14/27e3078e9c99bd3f4101e4f1d3fcefca"></script>
+          """
+
+          injected = 0
+          skipped = 0
+
+          for root, _, files in os.walk("."):
+              if ".git" in root or ".github" in root:
+                  continue
+
+              for file in files:
+                  if not file.endswith(".html"):
+                      continue
+
+                  path = os.path.join(root, file)
+                  with open(path, "r", encoding="utf-8", errors="ignore") as f:
+                      content = f.read()
+
+                  if AD_MARKER in content:
+                      skipped += 1
+                      continue
+
+                  changed = False
+                  for tag in ["</head>", "</HEAD>", "</body>", "</BODY>"]:
+                      if tag in content:
+                          content = content.replace(tag, f"{AD_SNIPPET}\n{tag}", 1)
+                          changed = True
+                          break
+
+                  if changed:
+                      with open(path, "w", encoding="utf-8") as f:
+                          f.write(content)
+                      injected += 1
+
+          print(f"Injected: {injected} | Skipped: {skipped}")
+          EOF
+
+      - name: Commit and Push Changes
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add .
+          git diff --quiet && git diff --staged --quiet || (git commit -m "📢 Inject ads to all HTML files" && git push)
