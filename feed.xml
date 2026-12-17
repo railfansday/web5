@@ -4,8 +4,14 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/web5/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 12:02:07 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:45:04 -0000</lastBuildDate>
     
+        <item>
+            <title>Tech Report: Paragon Corp dan Rumah Zakat Salurkan 200 Paket Sembako untuk Warga Rentan di Boyolali</title>
+            <link>https://railfansday.github.io/web5/artikel/tech-report-paragon-corp-dan-rumah-zakat-salurkan-200-paket-semba-484.html</link>
+            <guid>https://railfansday.github.io/web5/artikel/tech-report-paragon-corp-dan-rumah-zakat-salurkan-200-paket-semba-484.html</guid>
+            <description>Recent findings suggest that BOYOLALI – Sebanyak 200 warga rentan di Desa Tawengan, Kecamatan Sambi, Kabupaten Boyolali, menerima bantuan paket sembako dari PT Paragon Corp melalui program Paragonian Bergerak, Rabu (9/12/2026). Bantuan tersebut menyasar lansia dhuafa, janda atau ...</description>
+        </item>
         <item>
             <title>Kemenhaj Gelar Manasik Akbar di Awal Tahun Baru, Gus Irfan Harap Prabowo Hadir</title>
             <link>https://railfansday.github.io/web5/artikel/kemenhaj-gelar-manasik-akbar-di-awal-tahun-baru-gus-irfan-harap-p-483.html</link>
@@ -179,12 +185,6 @@
             <link>https://railfansday.github.io/web5/artikel/indeks-performa-petugas-haji-2027-naik-jadi-9313-455.html</link>
             <guid>https://railfansday.github.io/web5/artikel/indeks-performa-petugas-haji-2027-naik-jadi-9313-455.html</guid>
             <description>JAKARTA — Kementerian Haji dan Umrah (Kemenhaj) mencatat peningkatan indeks performa petugas haji Indonesia untuk musim haji 2027 menjadi 93,13. Capaian tersebut diperoleh berdasarkan pengukuran yang dilakukan bersama Badan Pusat Statistik (BPS) terhadap pemahaman dan kesiapan pe...</description>
-        </item>
-        <item>
-            <title>Industry News: Komnas Haji Minta Revisi UU Keuangan Haji Mengacu Fatwa MUI</title>
-            <link>https://railfansday.github.io/web5/artikel/industry-news-komnas-haji-minta-revisi-uu-keuangan-haji-mengacu-f-454.html</link>
-            <guid>https://railfansday.github.io/web5/artikel/industry-news-komnas-haji-minta-revisi-uu-keuangan-haji-mengacu-f-454.html</guid>
-            <description>Industry observers note that JAKARTA – Komisi Nasional Haji (Komnas Haji) mendorong revisi Undang-Undang Nomor 34 Tahun 2014 tentang Pengelolaan Keuangan Haji (UUPKH) mengacu pada keputusan Ijtima Ulama Komisi Fatwa Majelis Ulama Indonesia (MUI) 2024. Langkah ini dinilai penting ...</description>
         </item>
 </channel>
 </rss>
